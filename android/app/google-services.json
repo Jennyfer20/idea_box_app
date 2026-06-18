@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1089145203794",
+    "project_id": "boite-idees-app",
+    "storage_bucket": "boite-idees-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1089145203794:android:6d027c4bfd8cd3c351c38b",
+        "android_client_info": {
+          "package_name": "com.example.idea_box_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCguEGXRGT6do8nliEXHc32I8gJHtmoH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

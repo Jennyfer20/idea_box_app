@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutterfire --version)",
+      "Bash(dart pub:*)"
+    ]
+  }
+}
